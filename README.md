@@ -14,5 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hi, my name is CalebHai
-I'm a First‑year Computer Science student at USF interested in cybersecurity and software development.
+Hi, my name is CalebHai | I'm a First‑year Computer Science student at USF interested in cybersecurity and software development.
