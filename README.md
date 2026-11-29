@@ -15,3 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Hi, my name is CalebHai
+I'm a First‑year Computer Science student at USF interested in cybersecurity and software development.
